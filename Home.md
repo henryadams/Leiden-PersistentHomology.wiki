@@ -1,7 +1,9 @@
 # Introduction
 
-This tutorial accompanies the NSF-CBMS Conference and Software Day on Topological Methods in Machine Learning and Artificial Intelligence, http://blogs.cofc.edu/cbms-tda2019/.
-It was written by Henry Adams, Melissa McGuirl, and Yitzchak Solomon. It uses code from scikit-learn (http://scikit-learn.org/stable/), Ripser (https://github.com/Ripser/ripser), and a variety of other places, referenced throughout the text.
+This tutorial accompanies the Summer School on Data Science for Dynamical Systems, http://www.lorentzcenter.nl/lc/web/2019/1112/info.php3?wsid=1112&venue=Oort, at the Lorentz Center in Leiden, The Netherlands.
+It was written by Henry Adams, Melissa McGuirl, and Yitzchak Solomon, with the tutorial lead by Henry Adams and Pepijn Roos Hoefgeest. Please see the corresponding wiki page: https://github.com/henryadams/Leiden-PersistentHomology/wiki.
+The tutorial uses code from Ripser (https://github.com/Ripser/ripser), scikit-learn (http://scikit-learn.org/stable/), and a variety of other places, referenced throughout the text.
+
 
 If you code up a cool related example, please let us know and we may add it to this repository!
 
