@@ -126,10 +126,10 @@ Three circle model for optical images
 ## Exercises on persistent homology
 
 _Exercise_:
-Write a script (say in Python, or some other language) that selects 500 points uniformly at random (or approximately uniformly at random) from the annulus _{(x,y)|0.9<sup>2</sup>&le;x<sup>2</sup>+y<sup>2</sup>&le;1.1<sup>2</sup>}_ in _R<sup>2</sup>_. Compute its persistent homology barcodes using ripser.
+Write a script (say in Python, or some other language) that selects 400 points uniformly at random (or approximately uniformly at random) from the annulus _{(x,y)|0.95<sup>2</sup>&le;x<sup>2</sup>+y<sup>2</sup>&le;1.05<sup>2</sup>}_ in _R<sup>2</sup>_. Compute its persistent homology barcodes using Ripser.
 
 _Exercise_:
-Write a script (say in Python, or some other language) that selects 500 points uniformly at random (or approximately uniformly at random) from the "coconut shell" _{(x,y,z)|0.9<sup>2</sup>&le;x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>&le;1.1<sup>2</sup>}_ in _R<sup>3</sup>_. Compute its persistent homology barcodes using ripser.
+Write a script (say in Python, or some other language) that selects 400 points uniformly at random (or approximately uniformly at random) from the "coconut shell" _{(x,y,z)|0.95<sup>2</sup>&le;x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>&le;1.05<sup>2</sup>}_ in _R<sup>3</sup>_. Compute its persistent homology barcodes using Ripser.
 
 _Exercise_:
 Write a Python script (or code in some other language) that will select _n_ even-spaced points from the unit circle in the plane. Compute the persistent homology of the Vietoris-Rips complex of 4 points, 6, 9, 12, 15 points, and 20 equally spaced points.
@@ -137,10 +137,10 @@ Write a Python script (or code in some other language) that will select _n_ even
 Do you get ever homology above dimension 1?
 
 _Exercise_:
-Find a planar dataset _Z_ in _R<sup>2</sup>_ and a filtration value _t_ such that _VR(Z,t)_ has nonzero _Betti<sub>2</sub>_. Do a computation in ripser to confirm your answer. 
+Find a planar dataset _Z_ in _R<sup>2</sup>_ and a filtration value _t_ such that _VR(Z,t)_ has nonzero _Betti<sub>2</sub>_. Do a computation in Ripser to confirm your answer. 
 
 _Exercise_:
-Find a planar dataset _Z_ in _R<sup>2</sup>_ and a filtration value _t_ such that _VR(Z,t)_ has nonzero _Betti<sub>6</sub>_. Do a computation in ripser to confirm your answer. 
+Find a planar dataset _Z_ in _R<sup>2</sup>_ and a filtration value _t_ such that _VR(Z,t)_ has nonzero _Betti<sub>6</sub>_. Do a computation in Ripser to confirm your answer. 
 
 _Exercise_:
 Let _X_ be the 8 vertices of the cube in _R<sup>3</sup>_: _X={(&plusmn;1, &plusmn;1, &plusmn;1)}_. Equip _X_ with the Euclidean metric. Compute the persistent homology of the Vietoris-Rips complex of _X_. Do you get ever homology above dimension 2?
@@ -218,7 +218,7 @@ Melissa Mcguirl has written very nice code for using Ripser with Python, which i
 
 Alternatively, there is a Cython wrapper for Ripser available which might be more efficient and better for non-Linux machines. The wrapper is available here: https://pypi.org/project/ripser/
 
-Change directories to the `Leiden-PersistentHomology/persistent-homology` folder. Copy the Ripser executable into this folder (or alternatively, make sure that ripser is in your Python path, and then in line 45 of `getBarCodes.py`, change "./ripser
+Change directories to the `Leiden-PersistentHomology/persistent-homology` folder. Copy the Ripser executable into this folder (or alternatively, make sure that Ripser is in your Python path, and then in line 45 of `getBarCodes.py`, change "./ripser
  to "ripser"). In your terminal, try running the command
 ```
 python getBarCodes.py -i distance_matrices/ -o ripser_outputs/
