@@ -148,17 +148,21 @@ Let _X_ be the 8 vertices of the cube in _R<sup>3</sup>_: _X={(&plusmn;1, &plusm
 _Exercise_:
 One way to produce a torus is to take a square _[0, 1] x [0, 1]_ and then identify opposite sides. This is called a flat torus. More explicitly, the flat torus is the quotient space ([0, 1] x [0, 1]) / ~, where (0, y) ~ (1, y) for all _y_ in _[0, 1]_ and where _(x, 0) ~ (x, 1)_ for all _x_ in _[0, 1]_. The Euclidean metric on _[0, 1] x [0, 1]_ induces a metric on the flat torus. For example, in the induced metric on the flat torus, the distance between _(0, 1/2)_ and _(1, 1/2)_ is zero, since these two points are identified. The distance between _(1/10, 1/2)_ and _(9/10, 1/2)_ is _2/10_, by passing through the point _(0, 1/2) ~ (1, 1/2)_.
 
-Write a Python script (or code in another language) that selects 1,000 random points from the square _[0, 1] x [0, 1]_ and then computes the 1,000 x 1,000 distance matrix for these points under the induced metric on the flat torus. Use Ripser to compute the persistent homology of this metric space.
+Write a Python script (or code in another language) that selects 400 random points from the square _[0, 1] x [0, 1]_ and then computes the 400 x 400 distance matrix for these points under the induced metric on the flat torus. Use Ripser to compute the persistent homology of this metric space.
 
 _Exercise_:
 One way to produce a Klein bottle is to take a square _[0, 1] x [0, 1]_ and then identify opposite edges, with the left and right sides identified with a twist. This is called a flat Klein bottle. More explicitly, the flat Klein bottle is the quotient space ([0, 1] x [0, 1]) / ~, where _(0, y) ~ (1, 1 - y)_ for all _y_ in _[0, 1]_ and where _(x, 0) ~ (x, 1)_ for all _x_ in _[0, 1]_. The Euclidean metric on _[0, 1] x [0, 1]_ induces a metric on the flat Klein bottle. For example, in the induced metric on the flat Klein bottle, the distance between _(0, 4/10)_ and _(1, 6/10)_ is zero, since these two points are identified. The distance between _(1/10, 4/10)_ and _(9/10, 6/10)_ is _2/10_, by passing through the point _(0, 4/10) ~ (1, 6/10)_.
 
-Write a Python script (or code in another language) that selects 1,000 random points from the square _[0, 1] x [0, 1]_ and then computes the 1,000 x 1,000 distance matrix for these points under the induced metric on the flat Klein bottle. Use Ripser to compute the persistent homology of this metric space.
+Write a Python script (or code in another language) that selects 400 random points from the square _[0, 1] x [0, 1]_ and then computes the 400 x 400 distance matrix for these points under the induced metric on the flat Klein bottle. Use Ripser to compute the persistent homology of this metric space.
+
+If you have Ripser installed on your local machine, change to _Z/3Z_ coefficients and see how the persistent homology changes.
 
 _Exercise_:
 One way to produce a projective plane is to take the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_ and then identify antipodal points. More explicitly, the projective plane is the quotient space _S<sup>2</sup>_ / (_x_ ~ _-x_). The Euclidean metric on _S<sup>2</sup>_ induces a metric on the projective plane.
 
-Write a Python script (or code in another language)  that selects 1,000 random points from the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_ and then computes the 1,000 x 1,000 distance matrix for these points under the induced metric on the projective plane. Use Ripser to compute the persistent homology of this metric space.
+Write a Python script (or code in another language)  that selects 400 random points from the unit sphere _S<sup>2</sup>_ in _R<sup>3</sup>_ and then computes the 400 x 400 distance matrix for these points under the induced metric on the projective plane. Use Ripser to compute the persistent homology of this metric space.
+
+If you have Ripser installed on your local machine, change to _Z/3Z_ coefficients and see how the persistent homology changes.
 
 # Python
 
@@ -174,7 +178,7 @@ A more advanced (but very useful) step is to now download Ripser to your machine
 ```
 git clone https://github.com/Ripser/ripser.git
 cd ripser
-make
+make all
 ./ripser examples/sphere_3_192.lower_distance_matrix
 ```
 For convenience, copy the Unix executable file `ripser` into the folder `Leiden-PersistentHomology/persistent-homology`. You can use the flag ``--format distances`` to specify you are computing on a distance matrix, or ``--format point-cloud`` to specify you are computing on a point cloud. The flag ``--dim k`` specifies that homology is computed only up to dimension _k_, and the flag ``--threshold t`` specifies that persistent homology is computed only up to scale parameter _t_. For example, we can recreate all of the examples above with the following commands.
