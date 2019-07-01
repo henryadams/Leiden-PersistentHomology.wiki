@@ -10,7 +10,7 @@ However, you do need to download some datasets, which you can do by going to the
 
 # Persistent homology
 
-For Henry's "introduction to persistent homology" slides, please see http://www.math.colostate.edu/~adams/talks/AnIntroductionToAppliedAndComputationalTopology.pdf
+For Henry's "introduction to persistent homology" slides from the summer school, please see https://www.math.colostate.edu/~adams/talks/AnIntroductionToAppliedTopology_Slides_3parts.pdf
 
 We will be using Ripser (https://github.com/Ripser/ripser) in this tutorial. Some slides about how Ripser works are available at http://ulrich-bauer.org/ripser-talk.pdf.
 
