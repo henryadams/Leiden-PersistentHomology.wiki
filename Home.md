@@ -174,7 +174,7 @@ cd ripser
 make all
 ./ripser examples/sphere_3_192.lower_distance_matrix
 ```
-For convenience, copy the Unix executable file `ripser` into the folder `Leiden-PersistentHomology/persistent-homology`. You can use the flag ``--format distances`` to specify you are computing on a distance matrix, or ``--format point-cloud`` to specify you are computing on a point cloud. The flag ``--dim k`` specifies that homology is computed only up to dimension _k_, and the flag ``--threshold t`` specifies that persistent homology is computed only up to scale parameter _t_. For example, we can recreate all of the examples above with the following commands.
+For convenience, copy the Unix executable file `ripser` into the folder `Leiden-PersistentHomology/persistent-homology`, and also change directories into this folder. You can use the flag ``--format distances`` to specify you are computing on a distance matrix, or ``--format point-cloud`` to specify you are computing on a point cloud. The flag ``--dim k`` specifies that homology is computed only up to dimension _k_, and the flag ``--threshold t`` specifies that persistent homology is computed only up to scale parameter _t_. For example, we can recreate all of the examples above with the following commands.
 
 House example on the distance matrix:
 ```
