@@ -164,13 +164,6 @@ Write a Python script (or code in another language)  that selects 400 random poi
 
 If you have Ripser installed on your local machine, change to _Z/3Z_ coefficients and see how the persistent homology changes.
 
-# Python
-
-The remainder of this tutorial requires one to have Python and/or the Ripser software package installed. 
-
-Installing and running new code is annoying, especially if it is in a language (perhaps Python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to Python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
-
-If you don't yet have Python, and if you are a PC user, then we recommend installing Anaconda (https://www.anaconda.com/download/#macos). If you don't yet have Python, and if you are a Mac user, then we recommend installing Python 2.7.15 at (https://www.python.org/downloads/release/python-2715/). We expect the code to work with an existing version of Python that you may happen to have already.
 
 ## Ripser on your machine
 
@@ -212,11 +205,22 @@ Instead of just printing the Ripser output to your screen, you can also save it 
 ./ripser --format point-cloud point_clouds/house_points.txt | tee -a house_points_ripser_printed.txt
 ```
 
+
+# Python
+
+The remainder of this tutorial requires one to have Python and/or the Ripser software package installed. 
+
+Installing and running new code is annoying, especially if it is in a language (perhaps Python) that is unfamiliar to you. Nevertheless, we believe that it is extremely important for all practitioners of machine learning to have some exposure to Python. For this reason, the time you spend getting python running on your machine is time well spent, even though this can feel like a frustrating investment of time.
+
+If you don't yet have Python, and if you are a PC user, then we recommend installing Anaconda (https://www.anaconda.com/download/#macos). If you don't yet have Python, and if you are a Mac user, then we recommend installing Python 2.7.15 at (https://www.python.org/downloads/release/python-2715/). We expect the code to work with an existing version of Python that you may happen to have already.
+
+
+
 ## Ripser with Python
 
 Melissa Mcguirl has written very nice code for using Ripser with Python, which is what we will use in this section. In particular, the file `house_points_ripser_printed.txt` that we saved in the section above is not in a format that is terribly easy to work with. Melissa's code reformats Ripser output in a convenient manner!
 
-Alternatively, there is a Cython wrapper for Ripser available which might be more efficient and better for non-Linux machines. The wrapper is available here: https://pypi.org/project/ripser/
+Alternatively, there is a Cython wrapper for Ripser available which might be more efficient and better for non-Linux machines. The wrapper is available here: https://pypi.org/project/ripser/ or https://ripser.scikit-tda.org/.
 
 Change directories to the `Leiden-PersistentHomology/persistent-homology` folder. Copy the Ripser executable into this folder (or alternatively, make sure that Ripser is in your Python path, and then in line 45 of `getBarCodes.py`, change "./ripser
  to "ripser"). In your terminal, try running the command
