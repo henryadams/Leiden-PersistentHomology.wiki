@@ -2,7 +2,7 @@
 
 This tutorial accompanies the Summer School on Data Science for Dynamical Systems, http://www.lorentzcenter.nl/lc/web/2019/1112/info.php3?wsid=1112&venue=Oort, at the Lorentz Center in Leiden, The Netherlands.
 It was written by Henry Adams, Melissa McGuirl, and Yitzchak Solomon, with the tutorial lead by Henry Adams and Pepijn Roos Hoefgeest.
-The tutorial uses code from Ripser (https://github.com/Ripser/ripser) by Ulrich Bauer, scikit-learn (http://scikit-learn.org/stable/), and a variety of other places, referenced throughout the text.
+The tutorial uses code from Ripser (https://github.com/Ripser/ripser) by Ulrich Bauer (Bauer, 2015), scikit-learn (http://scikit-learn.org/stable/), and a variety of other places, referenced throughout the text.
 
 The first section of this tutorial (Persistent homology) requires no software download.
 However, you do need to download some datasets, which you can do by going to the webpage https://github.com/henryadams/Leiden-PersistentHomology and clicking on the "Clone or download" button.
@@ -486,7 +486,7 @@ M. A. Armstrong. _Basic Topology_. Springer, New York, Berlin, 1983.
 N. Atienza, R. Gonzalez-Diaz, and M. Soriano-Trigueros. On the stability of persistent entropy and new summary functions for topological data analysis. arXiv:1803.08304, 2018.
 
 U. Bauer. Ripser: A lean C++ code for the computation of Vietoris-Rips persistence barcodes. Software available at
-https://github.com/Ripser/ripser, 2017
+https://github.com/Ripser/ripser, 2015.
 
 M. W. Brown, S. Martin, S. N. Pollock, E. A. Coutsias, and J. P. Watson. Algorithmic dimensionality reduction for molecular structure analysis. _Journal of Chemical Physics_, 129:064118, 2008.
 
