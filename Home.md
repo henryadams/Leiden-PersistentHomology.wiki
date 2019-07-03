@@ -2,7 +2,7 @@
 
 This tutorial accompanies the Summer School on Data Science for Dynamical Systems, http://www.lorentzcenter.nl/lc/web/2019/1112/info.php3?wsid=1112&venue=Oort, at the Lorentz Center in Leiden, The Netherlands.
 It was written by Henry Adams, Melissa McGuirl, and Yitzchak Solomon, with the tutorial lead by Henry Adams and Pepijn Roos Hoefgeest.
-The tutorial uses code from Ripser (https://github.com/Ripser/ripser), scikit-learn (http://scikit-learn.org/stable/), and a variety of other places, referenced throughout the text.
+The tutorial uses code from Ripser (https://github.com/Ripser/ripser) by Ulrich Bauer, scikit-learn (http://scikit-learn.org/stable/), and a variety of other places, referenced throughout the text.
 
 The first section of this tutorial (Persistent homology) requires no software download.
 However, you do need to download some datasets, which you can do by going to the webpage https://github.com/henryadams/Leiden-PersistentHomology and clicking on the "Clone or download" button.
